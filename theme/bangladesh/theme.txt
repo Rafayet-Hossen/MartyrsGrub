@@ -1,0 +1,65 @@
+# Bangladesh GRUB theme — Jatiyo Smriti Soudho (National Martyrs' Memorial)
+# https://github.com/<your-user>/bangladesh-grub-theme   ·   GPL-3.0
+title-text: ""
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-color: "#02100c"
+terminal-font: "Noto Sans Mono Regular 16"
+terminal-box: "term_*.png"
+terminal-left: "10%"
+terminal-top: "10%"
+terminal-width: "80%"
+terminal-height: "80%"
+terminal-border: "0"
+
++ boot_menu {
+    left = 50%-380
+    top = 60%
+    width = 760
+    height = 26%
+    menu_pixmap_style = "menu_*.png"
+    item_font = "Noto Sans Regular 22"
+    item_color = "#f0ddd6"
+    selected_item_font = "Noto Sans Bold 26"
+    selected_item_color = "#ffffff"
+    selected_item_pixmap_style = "select_*.png"
+    icon_width = 36
+    icon_height = 36
+    item_icon_space = 18
+    item_height = 52
+    item_padding = 16
+    item_spacing = 8
+    scrollbar = false
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 50%-300
+    top = 88%
+    width = 600
+    height = 12
+    show_text = false
+    bar_style = "progress_bg_*.png"
+    highlight_style = "progress_hl_*.png"
+}
+
++ label {
+    id = "__timeout__"
+    left = 0
+    top = 90%
+    width = 100%
+    align = "center"
+    font = "Noto Sans Regular 18"
+    color = "#e8c9bd"
+    text = "Booting in %d seconds"
+}
+
++ label {
+    left = 0
+    top = 95%
+    width = 100%
+    align = "center"
+    font = "Noto Sans Regular 18"
+    color = "#9a8a84"
+    text = "Up/Down  select      Enter  boot      e  edit entry      c  command line"
+}

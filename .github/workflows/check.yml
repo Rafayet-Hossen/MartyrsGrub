@@ -1,0 +1,14 @@
+name: check
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: shellcheck
+        run: shellcheck install.sh uninstall.sh extras/add-chainload-entry.sh
+      - name: theme files present
+        run: |
+          for f in theme.txt background.png menu_c.png select_c.png icons/omarchy.png noto_sans_regular_22.pf2; do
+            test -f "theme/bangladesh/$f" || { echo "missing $f"; exit 1; }
+          done
